@@ -1,0 +1,1622 @@
+{
+  "rule_release": "jade-packing-v1",
+  "intake_manifest": "xunzhan-xiaoyu-20261201",
+  "generated_clock_bj": "2026-12-01 12:40:00",
+  "entry": {
+    "state": "crate-reservable",
+    "release": 1,
+    "live_release": 1,
+    "request_id": "jade-plan-entry-20261201",
+    "receipt": "efd1193307bd39f1be63a810",
+    "at": 1796100000,
+    "reasons": {
+      "lease-suspended": 1,
+      "out-of-area": 1
+    },
+    "matched_terms": [
+      "shock",
+      "crate"
+    ]
+  },
+  "parameters": {
+    "as_of": 1796100000,
+    "as_of_bj": "2026-12-01 12:40:00",
+    "depot": "quayside",
+    "rental_days": 7,
+    "budget_total": "20.00",
+    "currency": "CNY",
+    "loading_bays": 1,
+    "loading_close": 1796105100,
+    "loading_close_bj": "2026-12-01 14:05:00",
+    "co_pack": {
+      "same_grade_only": true,
+      "max_pieces_per_crate": 3,
+      "gap_cm": 2.0,
+      "policy_note": "同级玉器方可同箱；每箱不超过 3 件，单件独立软包+隔板，单层摆放，以控制合装磕碰风险"
+    }
+  },
+  "crates": [
+    {
+      "crate_id": "felt-crate",
+      "designation": "Shock Crate · 绒垫展箱",
+      "row_version": 1,
+      "area": "quayside",
+      "entry_position": 1,
+      "entry_estimated_fee": "8.52",
+      "fee_exact_for_period": "8.52",
+      "entry_reported_attenuated_shock_g": 4.48,
+      "attenuated_shock_exact_g": "4.480",
+      "shock_formula": "shock_tolerance_g * (1 - lining_grade_percent/100)",
+      "warehouse_queue_minutes": "28.0",
+      "usable_interior_cm": [
+        "69",
+        "90",
+        "119"
+      ],
+      "pickup_until": 1796105100,
+      "pickup_until_bj": "2026-12-01 14:05:00",
+      "source_batch": "readings-1",
+      "source_updated_at": 1796099930
+    },
+    {
+      "crate_id": "foam-crate",
+      "designation": "Shock Crate · 泡棉骨架箱",
+      "row_version": 1,
+      "area": "quayside",
+      "entry_position": 2,
+      "entry_estimated_fee": "12.47",
+      "fee_exact_for_period": "12.47",
+      "entry_reported_attenuated_shock_g": 4.841,
+      "attenuated_shock_exact_g": "4.8412",
+      "shock_formula": "shock_tolerance_g * (1 - lining_grade_percent/100)",
+      "warehouse_queue_minutes": "39.1",
+      "usable_interior_cm": [
+        "69",
+        "90",
+        "124"
+      ],
+      "pickup_until": 1796105100,
+      "pickup_until_bj": "2026-12-01 14:05:00",
+      "source_batch": "readings-1",
+      "source_updated_at": 1796099890
+    },
+    {
+      "crate_id": "spring-crate",
+      "designation": "Shock Crate · 弹性支架箱",
+      "row_version": 1,
+      "area": "quayside",
+      "entry_position": 3,
+      "entry_estimated_fee": "11.43",
+      "fee_exact_for_period": "11.43",
+      "entry_reported_attenuated_shock_g": 5.141,
+      "attenuated_shock_exact_g": "5.1408",
+      "shock_formula": "shock_tolerance_g * (1 - lining_grade_percent/100)",
+      "warehouse_queue_minutes": "50.2",
+      "usable_interior_cm": [
+        "69",
+        "90",
+        "129"
+      ],
+      "pickup_until": 1796105100,
+      "pickup_until_bj": "2026-12-01 14:05:00",
+      "source_batch": "readings-2",
+      "source_updated_at": 1796099850
+    }
+  ],
+  "excluded_crates": [
+    {
+      "crate_id": "airport-crate",
+      "designation": "Shock Crate · 机场周转箱",
+      "row_version": 1,
+      "area": "airport",
+      "stop_sale": false,
+      "rental_state": "open",
+      "reason": "库区 airport ≠ 请求库区 quayside"
+    },
+    {
+      "crate_id": "faulty-liner",
+      "designation": "Shock Crate · 衬垫缺损箱",
+      "row_version": 1,
+      "area": "quayside",
+      "stop_sale": true,
+      "rental_state": "open",
+      "reason": "stop_sale=true（停售/不可租，入口原因码 lease-suspended）"
+    }
+  ],
+  "subset_audits": [
+    {
+      "crate_ids": [
+        "felt-crate"
+      ],
+      "fee_exact": "8.52",
+      "fee_display": "8.52",
+      "budget": "20.00",
+      "budget_pass": true,
+      "budget_headroom": "11.48",
+      "makespan_min": "28.0",
+      "horizon_min": "85",
+      "schedule_pass": true,
+      "schedule_slack_min": "57.0",
+      "order_pass": true
+    },
+    {
+      "crate_ids": [
+        "foam-crate"
+      ],
+      "fee_exact": "12.47",
+      "fee_display": "12.47",
+      "budget": "20.00",
+      "budget_pass": true,
+      "budget_headroom": "7.53",
+      "makespan_min": "39.1",
+      "horizon_min": "85",
+      "schedule_pass": true,
+      "schedule_slack_min": "45.9",
+      "order_pass": true
+    },
+    {
+      "crate_ids": [
+        "felt-crate",
+        "foam-crate"
+      ],
+      "fee_exact": "20.99",
+      "fee_display": "20.99",
+      "budget": "20.00",
+      "budget_pass": false,
+      "budget_headroom": "-0.99",
+      "makespan_min": "67.1",
+      "horizon_min": "85",
+      "schedule_pass": true,
+      "schedule_slack_min": "17.9",
+      "order_pass": false
+    },
+    {
+      "crate_ids": [
+        "spring-crate"
+      ],
+      "fee_exact": "11.43",
+      "fee_display": "11.43",
+      "budget": "20.00",
+      "budget_pass": true,
+      "budget_headroom": "8.57",
+      "makespan_min": "50.2",
+      "horizon_min": "85",
+      "schedule_pass": true,
+      "schedule_slack_min": "34.8",
+      "order_pass": true
+    },
+    {
+      "crate_ids": [
+        "felt-crate",
+        "spring-crate"
+      ],
+      "fee_exact": "19.95",
+      "fee_display": "19.95",
+      "budget": "20.00",
+      "budget_pass": true,
+      "budget_headroom": "0.05",
+      "makespan_min": "78.2",
+      "horizon_min": "85",
+      "schedule_pass": true,
+      "schedule_slack_min": "6.8",
+      "order_pass": true
+    },
+    {
+      "crate_ids": [
+        "foam-crate",
+        "spring-crate"
+      ],
+      "fee_exact": "23.90",
+      "fee_display": "23.90",
+      "budget": "20.00",
+      "budget_pass": false,
+      "budget_headroom": "-3.90",
+      "makespan_min": "89.3",
+      "horizon_min": "85",
+      "schedule_pass": false,
+      "schedule_slack_min": "-4.3",
+      "order_pass": false
+    },
+    {
+      "crate_ids": [
+        "felt-crate",
+        "foam-crate",
+        "spring-crate"
+      ],
+      "fee_exact": "32.42",
+      "fee_display": "32.42",
+      "budget": "20.00",
+      "budget_pass": false,
+      "budget_headroom": "-12.42",
+      "makespan_min": "117.3",
+      "horizon_min": "85",
+      "schedule_pass": false,
+      "schedule_slack_min": "-32.3",
+      "order_pass": false
+    }
+  ],
+  "recommended": {
+    "shipped_count": 6,
+    "shipped": [
+      "J01",
+      "J02",
+      "J03",
+      "J07",
+      "J08",
+      "J09"
+    ],
+    "grade_points": 12,
+    "collision_risk": 8,
+    "fee_exact": "19.95",
+    "fee_display": "19.95",
+    "schedule": {
+      "bays": 1,
+      "horizon_min": "85",
+      "makespan_min": "78.2",
+      "feasible": true,
+      "timeline": [
+        {
+          "bay": 1,
+          "crate_id": "felt-crate",
+          "start_min": "0",
+          "end_min": "28.0",
+          "start_bj": "2026-12-01 12:40:00",
+          "end_bj": "2026-12-01 13:08:00",
+          "duration_min": "28.0"
+        },
+        {
+          "bay": 1,
+          "crate_id": "spring-crate",
+          "start_min": "28.0",
+          "end_min": "78.2",
+          "start_bj": "2026-12-01 13:08:00",
+          "end_bj": "2026-12-01 13:58:12",
+          "duration_min": "50.2"
+        }
+      ],
+      "slack_min": "6.8"
+    },
+    "canonical": "felt-crate:J01+J02+J03|spring-crate:J07+J08+J09",
+    "crates": [
+      {
+        "crate_id": "felt-crate",
+        "item_ids": [
+          "J01",
+          "J02",
+          "J03"
+        ],
+        "items": [
+          {
+            "id": "J01",
+            "name": "青玉琮",
+            "grade": "一级",
+            "dims_cm": [
+              16,
+              16,
+              22
+            ],
+            "packed_cm": [
+              18,
+              18,
+              24
+            ],
+            "shock_tolerance_g": "5.20",
+            "weight_kg": 2.6
+          },
+          {
+            "id": "J02",
+            "name": "青玉谷纹璧",
+            "grade": "一级",
+            "dims_cm": [
+              20,
+              20,
+              3
+            ],
+            "packed_cm": [
+              24,
+              24,
+              8
+            ],
+            "shock_tolerance_g": "5.14",
+            "weight_kg": 1.8
+          },
+          {
+            "id": "J03",
+            "name": "青玉璜",
+            "grade": "一级",
+            "dims_cm": [
+              18,
+              10,
+              4
+            ],
+            "packed_cm": [
+              22,
+              14,
+              8
+            ],
+            "shock_tolerance_g": "4.84",
+            "weight_kg": 0.9
+          }
+        ],
+        "shock_verdicts": [
+          {
+            "item_id": "J01",
+            "tolerance": "5.20",
+            "attenuated": "4.480",
+            "pass_exact": true,
+            "rounded_to_2dp": "4.48",
+            "rounded_to_3dp": "4.480",
+            "rounding_masks_failure": false
+          },
+          {
+            "item_id": "J02",
+            "tolerance": "5.14",
+            "attenuated": "4.480",
+            "pass_exact": true,
+            "rounded_to_2dp": "4.48",
+            "rounded_to_3dp": "4.480",
+            "rounding_masks_failure": false
+          },
+          {
+            "item_id": "J03",
+            "tolerance": "4.84",
+            "attenuated": "4.480",
+            "pass_exact": true,
+            "rounded_to_2dp": "4.48",
+            "rounded_to_3dp": "4.480",
+            "rounding_masks_failure": false
+          }
+        ],
+        "layout_rows": [
+          [
+            "J01占地24×18cm",
+            "J02占地24×24cm",
+            "J03占地22×14cm"
+          ]
+        ],
+        "collision_risk": 6,
+        "reasons": []
+      },
+      {
+        "crate_id": "spring-crate",
+        "item_ids": [
+          "J07",
+          "J08",
+          "J09"
+        ],
+        "items": [
+          {
+            "id": "J07",
+            "name": "青玉猪龙",
+            "grade": "三级",
+            "dims_cm": [
+              10,
+              7,
+              9
+            ],
+            "packed_cm": [
+              14,
+              11,
+              13
+            ],
+            "shock_tolerance_g": "6.50",
+            "weight_kg": 1.1
+          },
+          {
+            "id": "J08",
+            "name": "青玉蝉",
+            "grade": "三级",
+            "dims_cm": [
+              7,
+              4,
+              10
+            ],
+            "packed_cm": [
+              11,
+              8,
+              14
+            ],
+            "shock_tolerance_g": "6.00",
+            "weight_kg": 0.4
+          },
+          {
+            "id": "J09",
+            "name": "青玉扳指",
+            "grade": "三级",
+            "dims_cm": [
+              4,
+              4,
+              4
+            ],
+            "packed_cm": [
+              8,
+              8,
+              8
+            ],
+            "shock_tolerance_g": "5.50",
+            "weight_kg": 0.18
+          }
+        ],
+        "shock_verdicts": [
+          {
+            "item_id": "J07",
+            "tolerance": "6.50",
+            "attenuated": "5.1408",
+            "pass_exact": true,
+            "rounded_to_2dp": "5.14",
+            "rounded_to_3dp": "5.141",
+            "rounding_masks_failure": false
+          },
+          {
+            "item_id": "J08",
+            "tolerance": "6.00",
+            "attenuated": "5.1408",
+            "pass_exact": true,
+            "rounded_to_2dp": "5.14",
+            "rounded_to_3dp": "5.141",
+            "rounding_masks_failure": false
+          },
+          {
+            "item_id": "J09",
+            "tolerance": "5.50",
+            "attenuated": "5.1408",
+            "pass_exact": true,
+            "rounded_to_2dp": "5.14",
+            "rounded_to_3dp": "5.141",
+            "rounding_masks_failure": false
+          }
+        ],
+        "layout_rows": [
+          [
+            "J07占地14×13cm",
+            "J08占地14×11cm",
+            "J09占地8×8cm"
+          ]
+        ],
+        "collision_risk": 2,
+        "reasons": []
+      }
+    ]
+  },
+  "alternatives": [
+    {
+      "shipped_count": 6,
+      "shipped": [
+        "J04",
+        "J05",
+        "J06",
+        "J07",
+        "J08",
+        "J09"
+      ],
+      "grade_points": 9,
+      "collision_risk": 6,
+      "fee_exact": "19.95",
+      "fee_display": "19.95",
+      "schedule": {
+        "bays": 1,
+        "horizon_min": "85",
+        "makespan_min": "78.2",
+        "feasible": true,
+        "timeline": [
+          {
+            "bay": 1,
+            "crate_id": "felt-crate",
+            "start_min": "0",
+            "end_min": "28.0",
+            "start_bj": "2026-12-01 12:40:00",
+            "end_bj": "2026-12-01 13:08:00",
+            "duration_min": "28.0"
+          },
+          {
+            "bay": 1,
+            "crate_id": "spring-crate",
+            "start_min": "28.0",
+            "end_min": "78.2",
+            "start_bj": "2026-12-01 13:08:00",
+            "end_bj": "2026-12-01 13:58:12",
+            "duration_min": "50.2"
+          }
+        ],
+        "slack_min": "6.8"
+      },
+      "canonical": "felt-crate:J04+J05+J06|spring-crate:J07+J08+J09",
+      "crates": [
+        {
+          "crate_id": "felt-crate",
+          "item_ids": [
+            "J04",
+            "J05",
+            "J06"
+          ],
+          "items": [
+            {
+              "id": "J04",
+              "name": "白玉龙纹玦",
+              "grade": "二级",
+              "dims_cm": [
+                12,
+                12,
+                3
+              ],
+              "packed_cm": [
+                16,
+                16,
+                8
+              ],
+              "shock_tolerance_g": "5.60",
+              "weight_kg": 0.7
+            },
+            {
+              "id": "J05",
+              "name": "青玉勒子",
+              "grade": "二级",
+              "dims_cm": [
+                4,
+                4,
+                11
+              ],
+              "packed_cm": [
+                8,
+                8,
+                15
+              ],
+              "shock_tolerance_g": "5.1408",
+              "weight_kg": 0.35
+            },
+            {
+              "id": "J06",
+              "name": "青玉簪",
+              "grade": "二级",
+              "dims_cm": [
+                2,
+                2,
+                17
+              ],
+              "packed_cm": [
+                6,
+                6,
+                21
+              ],
+              "shock_tolerance_g": "4.90",
+              "weight_kg": 0.12
+            }
+          ],
+          "shock_verdicts": [
+            {
+              "item_id": "J04",
+              "tolerance": "5.60",
+              "attenuated": "4.480",
+              "pass_exact": true,
+              "rounded_to_2dp": "4.48",
+              "rounded_to_3dp": "4.480",
+              "rounding_masks_failure": false
+            },
+            {
+              "item_id": "J05",
+              "tolerance": "5.1408",
+              "attenuated": "4.480",
+              "pass_exact": true,
+              "rounded_to_2dp": "4.48",
+              "rounded_to_3dp": "4.480",
+              "rounding_masks_failure": false
+            },
+            {
+              "item_id": "J06",
+              "tolerance": "4.90",
+              "attenuated": "4.480",
+              "pass_exact": true,
+              "rounded_to_2dp": "4.48",
+              "rounded_to_3dp": "4.480",
+              "rounding_masks_failure": false
+            }
+          ],
+          "layout_rows": [
+            [
+              "J04占地16×16cm",
+              "J05占地15×8cm",
+              "J06占地21×6cm"
+            ]
+          ],
+          "collision_risk": 4,
+          "reasons": []
+        },
+        {
+          "crate_id": "spring-crate",
+          "item_ids": [
+            "J07",
+            "J08",
+            "J09"
+          ],
+          "items": [
+            {
+              "id": "J07",
+              "name": "青玉猪龙",
+              "grade": "三级",
+              "dims_cm": [
+                10,
+                7,
+                9
+              ],
+              "packed_cm": [
+                14,
+                11,
+                13
+              ],
+              "shock_tolerance_g": "6.50",
+              "weight_kg": 1.1
+            },
+            {
+              "id": "J08",
+              "name": "青玉蝉",
+              "grade": "三级",
+              "dims_cm": [
+                7,
+                4,
+                10
+              ],
+              "packed_cm": [
+                11,
+                8,
+                14
+              ],
+              "shock_tolerance_g": "6.00",
+              "weight_kg": 0.4
+            },
+            {
+              "id": "J09",
+              "name": "青玉扳指",
+              "grade": "三级",
+              "dims_cm": [
+                4,
+                4,
+                4
+              ],
+              "packed_cm": [
+                8,
+                8,
+                8
+              ],
+              "shock_tolerance_g": "5.50",
+              "weight_kg": 0.18
+            }
+          ],
+          "shock_verdicts": [
+            {
+              "item_id": "J07",
+              "tolerance": "6.50",
+              "attenuated": "5.1408",
+              "pass_exact": true,
+              "rounded_to_2dp": "5.14",
+              "rounded_to_3dp": "5.141",
+              "rounding_masks_failure": false
+            },
+            {
+              "item_id": "J08",
+              "tolerance": "6.00",
+              "attenuated": "5.1408",
+              "pass_exact": true,
+              "rounded_to_2dp": "5.14",
+              "rounded_to_3dp": "5.141",
+              "rounding_masks_failure": false
+            },
+            {
+              "item_id": "J09",
+              "tolerance": "5.50",
+              "attenuated": "5.1408",
+              "pass_exact": true,
+              "rounded_to_2dp": "5.14",
+              "rounded_to_3dp": "5.141",
+              "rounding_masks_failure": false
+            }
+          ],
+          "layout_rows": [
+            [
+              "J07占地14×13cm",
+              "J08占地14×11cm",
+              "J09占地8×8cm"
+            ]
+          ],
+          "collision_risk": 2,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "shipped_count": 5,
+      "shipped": [
+        "J01",
+        "J02",
+        "J03",
+        "J04",
+        "J05"
+      ],
+      "grade_points": 13,
+      "collision_risk": 8,
+      "fee_exact": "19.95",
+      "fee_display": "19.95",
+      "schedule": {
+        "bays": 1,
+        "horizon_min": "85",
+        "makespan_min": "78.2",
+        "feasible": true,
+        "timeline": [
+          {
+            "bay": 1,
+            "crate_id": "felt-crate",
+            "start_min": "0",
+            "end_min": "28.0",
+            "start_bj": "2026-12-01 12:40:00",
+            "end_bj": "2026-12-01 13:08:00",
+            "duration_min": "28.0"
+          },
+          {
+            "bay": 1,
+            "crate_id": "spring-crate",
+            "start_min": "28.0",
+            "end_min": "78.2",
+            "start_bj": "2026-12-01 13:08:00",
+            "end_bj": "2026-12-01 13:58:12",
+            "duration_min": "50.2"
+          }
+        ],
+        "slack_min": "6.8"
+      },
+      "canonical": "felt-crate:J01+J02+J03|spring-crate:J04+J05",
+      "crates": [
+        {
+          "crate_id": "felt-crate",
+          "item_ids": [
+            "J01",
+            "J02",
+            "J03"
+          ],
+          "items": [
+            {
+              "id": "J01",
+              "name": "青玉琮",
+              "grade": "一级",
+              "dims_cm": [
+                16,
+                16,
+                22
+              ],
+              "packed_cm": [
+                18,
+                18,
+                24
+              ],
+              "shock_tolerance_g": "5.20",
+              "weight_kg": 2.6
+            },
+            {
+              "id": "J02",
+              "name": "青玉谷纹璧",
+              "grade": "一级",
+              "dims_cm": [
+                20,
+                20,
+                3
+              ],
+              "packed_cm": [
+                24,
+                24,
+                8
+              ],
+              "shock_tolerance_g": "5.14",
+              "weight_kg": 1.8
+            },
+            {
+              "id": "J03",
+              "name": "青玉璜",
+              "grade": "一级",
+              "dims_cm": [
+                18,
+                10,
+                4
+              ],
+              "packed_cm": [
+                22,
+                14,
+                8
+              ],
+              "shock_tolerance_g": "4.84",
+              "weight_kg": 0.9
+            }
+          ],
+          "shock_verdicts": [
+            {
+              "item_id": "J01",
+              "tolerance": "5.20",
+              "attenuated": "4.480",
+              "pass_exact": true,
+              "rounded_to_2dp": "4.48",
+              "rounded_to_3dp": "4.480",
+              "rounding_masks_failure": false
+            },
+            {
+              "item_id": "J02",
+              "tolerance": "5.14",
+              "attenuated": "4.480",
+              "pass_exact": true,
+              "rounded_to_2dp": "4.48",
+              "rounded_to_3dp": "4.480",
+              "rounding_masks_failure": false
+            },
+            {
+              "item_id": "J03",
+              "tolerance": "4.84",
+              "attenuated": "4.480",
+              "pass_exact": true,
+              "rounded_to_2dp": "4.48",
+              "rounded_to_3dp": "4.480",
+              "rounding_masks_failure": false
+            }
+          ],
+          "layout_rows": [
+            [
+              "J01占地24×18cm",
+              "J02占地24×24cm",
+              "J03占地22×14cm"
+            ]
+          ],
+          "collision_risk": 6,
+          "reasons": []
+        },
+        {
+          "crate_id": "spring-crate",
+          "item_ids": [
+            "J04",
+            "J05"
+          ],
+          "items": [
+            {
+              "id": "J04",
+              "name": "白玉龙纹玦",
+              "grade": "二级",
+              "dims_cm": [
+                12,
+                12,
+                3
+              ],
+              "packed_cm": [
+                16,
+                16,
+                8
+              ],
+              "shock_tolerance_g": "5.60",
+              "weight_kg": 0.7
+            },
+            {
+              "id": "J05",
+              "name": "青玉勒子",
+              "grade": "二级",
+              "dims_cm": [
+                4,
+                4,
+                11
+              ],
+              "packed_cm": [
+                8,
+                8,
+                15
+              ],
+              "shock_tolerance_g": "5.1408",
+              "weight_kg": 0.35
+            }
+          ],
+          "shock_verdicts": [
+            {
+              "item_id": "J04",
+              "tolerance": "5.60",
+              "attenuated": "5.1408",
+              "pass_exact": true,
+              "rounded_to_2dp": "5.14",
+              "rounded_to_3dp": "5.141",
+              "rounding_masks_failure": false
+            },
+            {
+              "item_id": "J05",
+              "tolerance": "5.1408",
+              "attenuated": "5.1408",
+              "pass_exact": true,
+              "rounded_to_2dp": "5.14",
+              "rounded_to_3dp": "5.141",
+              "rounding_masks_failure": false
+            }
+          ],
+          "layout_rows": [
+            [
+              "J04占地16×16cm",
+              "J05占地15×8cm"
+            ]
+          ],
+          "collision_risk": 2,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "shipped_count": 5,
+      "shipped": [
+        "J01",
+        "J02",
+        "J03",
+        "J07",
+        "J08"
+      ],
+      "grade_points": 11,
+      "collision_risk": 7,
+      "fee_exact": "19.95",
+      "fee_display": "19.95",
+      "schedule": {
+        "bays": 1,
+        "horizon_min": "85",
+        "makespan_min": "78.2",
+        "feasible": true,
+        "timeline": [
+          {
+            "bay": 1,
+            "crate_id": "felt-crate",
+            "start_min": "0",
+            "end_min": "28.0",
+            "start_bj": "2026-12-01 12:40:00",
+            "end_bj": "2026-12-01 13:08:00",
+            "duration_min": "28.0"
+          },
+          {
+            "bay": 1,
+            "crate_id": "spring-crate",
+            "start_min": "28.0",
+            "end_min": "78.2",
+            "start_bj": "2026-12-01 13:08:00",
+            "end_bj": "2026-12-01 13:58:12",
+            "duration_min": "50.2"
+          }
+        ],
+        "slack_min": "6.8"
+      },
+      "canonical": "felt-crate:J01+J02+J03|spring-crate:J07+J08",
+      "crates": [
+        {
+          "crate_id": "felt-crate",
+          "item_ids": [
+            "J01",
+            "J02",
+            "J03"
+          ],
+          "items": [
+            {
+              "id": "J01",
+              "name": "青玉琮",
+              "grade": "一级",
+              "dims_cm": [
+                16,
+                16,
+                22
+              ],
+              "packed_cm": [
+                18,
+                18,
+                24
+              ],
+              "shock_tolerance_g": "5.20",
+              "weight_kg": 2.6
+            },
+            {
+              "id": "J02",
+              "name": "青玉谷纹璧",
+              "grade": "一级",
+              "dims_cm": [
+                20,
+                20,
+                3
+              ],
+              "packed_cm": [
+                24,
+                24,
+                8
+              ],
+              "shock_tolerance_g": "5.14",
+              "weight_kg": 1.8
+            },
+            {
+              "id": "J03",
+              "name": "青玉璜",
+              "grade": "一级",
+              "dims_cm": [
+                18,
+                10,
+                4
+              ],
+              "packed_cm": [
+                22,
+                14,
+                8
+              ],
+              "shock_tolerance_g": "4.84",
+              "weight_kg": 0.9
+            }
+          ],
+          "shock_verdicts": [
+            {
+              "item_id": "J01",
+              "tolerance": "5.20",
+              "attenuated": "4.480",
+              "pass_exact": true,
+              "rounded_to_2dp": "4.48",
+              "rounded_to_3dp": "4.480",
+              "rounding_masks_failure": false
+            },
+            {
+              "item_id": "J02",
+              "tolerance": "5.14",
+              "attenuated": "4.480",
+              "pass_exact": true,
+              "rounded_to_2dp": "4.48",
+              "rounded_to_3dp": "4.480",
+              "rounding_masks_failure": false
+            },
+            {
+              "item_id": "J03",
+              "tolerance": "4.84",
+              "attenuated": "4.480",
+              "pass_exact": true,
+              "rounded_to_2dp": "4.48",
+              "rounded_to_3dp": "4.480",
+              "rounding_masks_failure": false
+            }
+          ],
+          "layout_rows": [
+            [
+              "J01占地24×18cm",
+              "J02占地24×24cm",
+              "J03占地22×14cm"
+            ]
+          ],
+          "collision_risk": 6,
+          "reasons": []
+        },
+        {
+          "crate_id": "spring-crate",
+          "item_ids": [
+            "J07",
+            "J08"
+          ],
+          "items": [
+            {
+              "id": "J07",
+              "name": "青玉猪龙",
+              "grade": "三级",
+              "dims_cm": [
+                10,
+                7,
+                9
+              ],
+              "packed_cm": [
+                14,
+                11,
+                13
+              ],
+              "shock_tolerance_g": "6.50",
+              "weight_kg": 1.1
+            },
+            {
+              "id": "J08",
+              "name": "青玉蝉",
+              "grade": "三级",
+              "dims_cm": [
+                7,
+                4,
+                10
+              ],
+              "packed_cm": [
+                11,
+                8,
+                14
+              ],
+              "shock_tolerance_g": "6.00",
+              "weight_kg": 0.4
+            }
+          ],
+          "shock_verdicts": [
+            {
+              "item_id": "J07",
+              "tolerance": "6.50",
+              "attenuated": "5.1408",
+              "pass_exact": true,
+              "rounded_to_2dp": "5.14",
+              "rounded_to_3dp": "5.141",
+              "rounding_masks_failure": false
+            },
+            {
+              "item_id": "J08",
+              "tolerance": "6.00",
+              "attenuated": "5.1408",
+              "pass_exact": true,
+              "rounded_to_2dp": "5.14",
+              "rounded_to_3dp": "5.141",
+              "rounding_masks_failure": false
+            }
+          ],
+          "layout_rows": [
+            [
+              "J07占地14×13cm",
+              "J08占地14×11cm"
+            ]
+          ],
+          "collision_risk": 1,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "shipped_count": 5,
+      "shipped": [
+        "J01",
+        "J02",
+        "J03",
+        "J07",
+        "J09"
+      ],
+      "grade_points": 11,
+      "collision_risk": 7,
+      "fee_exact": "19.95",
+      "fee_display": "19.95",
+      "schedule": {
+        "bays": 1,
+        "horizon_min": "85",
+        "makespan_min": "78.2",
+        "feasible": true,
+        "timeline": [
+          {
+            "bay": 1,
+            "crate_id": "felt-crate",
+            "start_min": "0",
+            "end_min": "28.0",
+            "start_bj": "2026-12-01 12:40:00",
+            "end_bj": "2026-12-01 13:08:00",
+            "duration_min": "28.0"
+          },
+          {
+            "bay": 1,
+            "crate_id": "spring-crate",
+            "start_min": "28.0",
+            "end_min": "78.2",
+            "start_bj": "2026-12-01 13:08:00",
+            "end_bj": "2026-12-01 13:58:12",
+            "duration_min": "50.2"
+          }
+        ],
+        "slack_min": "6.8"
+      },
+      "canonical": "felt-crate:J01+J02+J03|spring-crate:J07+J09",
+      "crates": [
+        {
+          "crate_id": "felt-crate",
+          "item_ids": [
+            "J01",
+            "J02",
+            "J03"
+          ],
+          "items": [
+            {
+              "id": "J01",
+              "name": "青玉琮",
+              "grade": "一级",
+              "dims_cm": [
+                16,
+                16,
+                22
+              ],
+              "packed_cm": [
+                18,
+                18,
+                24
+              ],
+              "shock_tolerance_g": "5.20",
+              "weight_kg": 2.6
+            },
+            {
+              "id": "J02",
+              "name": "青玉谷纹璧",
+              "grade": "一级",
+              "dims_cm": [
+                20,
+                20,
+                3
+              ],
+              "packed_cm": [
+                24,
+                24,
+                8
+              ],
+              "shock_tolerance_g": "5.14",
+              "weight_kg": 1.8
+            },
+            {
+              "id": "J03",
+              "name": "青玉璜",
+              "grade": "一级",
+              "dims_cm": [
+                18,
+                10,
+                4
+              ],
+              "packed_cm": [
+                22,
+                14,
+                8
+              ],
+              "shock_tolerance_g": "4.84",
+              "weight_kg": 0.9
+            }
+          ],
+          "shock_verdicts": [
+            {
+              "item_id": "J01",
+              "tolerance": "5.20",
+              "attenuated": "4.480",
+              "pass_exact": true,
+              "rounded_to_2dp": "4.48",
+              "rounded_to_3dp": "4.480",
+              "rounding_masks_failure": false
+            },
+            {
+              "item_id": "J02",
+              "tolerance": "5.14",
+              "attenuated": "4.480",
+              "pass_exact": true,
+              "rounded_to_2dp": "4.48",
+              "rounded_to_3dp": "4.480",
+              "rounding_masks_failure": false
+            },
+            {
+              "item_id": "J03",
+              "tolerance": "4.84",
+              "attenuated": "4.480",
+              "pass_exact": true,
+              "rounded_to_2dp": "4.48",
+              "rounded_to_3dp": "4.480",
+              "rounding_masks_failure": false
+            }
+          ],
+          "layout_rows": [
+            [
+              "J01占地24×18cm",
+              "J02占地24×24cm",
+              "J03占地22×14cm"
+            ]
+          ],
+          "collision_risk": 6,
+          "reasons": []
+        },
+        {
+          "crate_id": "spring-crate",
+          "item_ids": [
+            "J07",
+            "J09"
+          ],
+          "items": [
+            {
+              "id": "J07",
+              "name": "青玉猪龙",
+              "grade": "三级",
+              "dims_cm": [
+                10,
+                7,
+                9
+              ],
+              "packed_cm": [
+                14,
+                11,
+                13
+              ],
+              "shock_tolerance_g": "6.50",
+              "weight_kg": 1.1
+            },
+            {
+              "id": "J09",
+              "name": "青玉扳指",
+              "grade": "三级",
+              "dims_cm": [
+                4,
+                4,
+                4
+              ],
+              "packed_cm": [
+                8,
+                8,
+                8
+              ],
+              "shock_tolerance_g": "5.50",
+              "weight_kg": 0.18
+            }
+          ],
+          "shock_verdicts": [
+            {
+              "item_id": "J07",
+              "tolerance": "6.50",
+              "attenuated": "5.1408",
+              "pass_exact": true,
+              "rounded_to_2dp": "5.14",
+              "rounded_to_3dp": "5.141",
+              "rounding_masks_failure": false
+            },
+            {
+              "item_id": "J09",
+              "tolerance": "5.50",
+              "attenuated": "5.1408",
+              "pass_exact": true,
+              "rounded_to_2dp": "5.14",
+              "rounded_to_3dp": "5.141",
+              "rounding_masks_failure": false
+            }
+          ],
+          "layout_rows": [
+            [
+              "J07占地14×13cm",
+              "J09占地8×8cm"
+            ]
+          ],
+          "collision_risk": 1,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "shipped_count": 5,
+      "shipped": [
+        "J01",
+        "J02",
+        "J03",
+        "J08",
+        "J09"
+      ],
+      "grade_points": 11,
+      "collision_risk": 7,
+      "fee_exact": "19.95",
+      "fee_display": "19.95",
+      "schedule": {
+        "bays": 1,
+        "horizon_min": "85",
+        "makespan_min": "78.2",
+        "feasible": true,
+        "timeline": [
+          {
+            "bay": 1,
+            "crate_id": "felt-crate",
+            "start_min": "0",
+            "end_min": "28.0",
+            "start_bj": "2026-12-01 12:40:00",
+            "end_bj": "2026-12-01 13:08:00",
+            "duration_min": "28.0"
+          },
+          {
+            "bay": 1,
+            "crate_id": "spring-crate",
+            "start_min": "28.0",
+            "end_min": "78.2",
+            "start_bj": "2026-12-01 13:08:00",
+            "end_bj": "2026-12-01 13:58:12",
+            "duration_min": "50.2"
+          }
+        ],
+        "slack_min": "6.8"
+      },
+      "canonical": "felt-crate:J01+J02+J03|spring-crate:J08+J09",
+      "crates": [
+        {
+          "crate_id": "felt-crate",
+          "item_ids": [
+            "J01",
+            "J02",
+            "J03"
+          ],
+          "items": [
+            {
+              "id": "J01",
+              "name": "青玉琮",
+              "grade": "一级",
+              "dims_cm": [
+                16,
+                16,
+                22
+              ],
+              "packed_cm": [
+                18,
+                18,
+                24
+              ],
+              "shock_tolerance_g": "5.20",
+              "weight_kg": 2.6
+            },
+            {
+              "id": "J02",
+              "name": "青玉谷纹璧",
+              "grade": "一级",
+              "dims_cm": [
+                20,
+                20,
+                3
+              ],
+              "packed_cm": [
+                24,
+                24,
+                8
+              ],
+              "shock_tolerance_g": "5.14",
+              "weight_kg": 1.8
+            },
+            {
+              "id": "J03",
+              "name": "青玉璜",
+              "grade": "一级",
+              "dims_cm": [
+                18,
+                10,
+                4
+              ],
+              "packed_cm": [
+                22,
+                14,
+                8
+              ],
+              "shock_tolerance_g": "4.84",
+              "weight_kg": 0.9
+            }
+          ],
+          "shock_verdicts": [
+            {
+              "item_id": "J01",
+              "tolerance": "5.20",
+              "attenuated": "4.480",
+              "pass_exact": true,
+              "rounded_to_2dp": "4.48",
+              "rounded_to_3dp": "4.480",
+              "rounding_masks_failure": false
+            },
+            {
+              "item_id": "J02",
+              "tolerance": "5.14",
+              "attenuated": "4.480",
+              "pass_exact": true,
+              "rounded_to_2dp": "4.48",
+              "rounded_to_3dp": "4.480",
+              "rounding_masks_failure": false
+            },
+            {
+              "item_id": "J03",
+              "tolerance": "4.84",
+              "attenuated": "4.480",
+              "pass_exact": true,
+              "rounded_to_2dp": "4.48",
+              "rounded_to_3dp": "4.480",
+              "rounding_masks_failure": false
+            }
+          ],
+          "layout_rows": [
+            [
+              "J01占地24×18cm",
+              "J02占地24×24cm",
+              "J03占地22×14cm"
+            ]
+          ],
+          "collision_risk": 6,
+          "reasons": []
+        },
+        {
+          "crate_id": "spring-crate",
+          "item_ids": [
+            "J08",
+            "J09"
+          ],
+          "items": [
+            {
+              "id": "J08",
+              "name": "青玉蝉",
+              "grade": "三级",
+              "dims_cm": [
+                7,
+                4,
+                10
+              ],
+              "packed_cm": [
+                11,
+                8,
+                14
+              ],
+              "shock_tolerance_g": "6.00",
+              "weight_kg": 0.4
+            },
+            {
+              "id": "J09",
+              "name": "青玉扳指",
+              "grade": "三级",
+              "dims_cm": [
+                4,
+                4,
+                4
+              ],
+              "packed_cm": [
+                8,
+                8,
+                8
+              ],
+              "shock_tolerance_g": "5.50",
+              "weight_kg": 0.18
+            }
+          ],
+          "shock_verdicts": [
+            {
+              "item_id": "J08",
+              "tolerance": "6.00",
+              "attenuated": "5.1408",
+              "pass_exact": true,
+              "rounded_to_2dp": "5.14",
+              "rounded_to_3dp": "5.141",
+              "rounding_masks_failure": false
+            },
+            {
+              "item_id": "J09",
+              "tolerance": "5.50",
+              "attenuated": "5.1408",
+              "pass_exact": true,
+              "rounded_to_2dp": "5.14",
+              "rounded_to_3dp": "5.141",
+              "rounding_masks_failure": false
+            }
+          ],
+          "layout_rows": [
+            [
+              "J08占地14×11cm",
+              "J09占地8×8cm"
+            ]
+          ],
+          "collision_risk": 1,
+          "reasons": []
+        }
+      ]
+    }
+  ],
+  "stay": [
+    {
+      "item_id": "J04",
+      "name": "白玉龙纹玦",
+      "grade": "二级",
+      "shock_blocked_crates": [],
+      "safe_gated_crates": [
+        "felt-crate",
+        "foam-crate",
+        "spring-crate"
+      ],
+      "reason": "容量与优先级取舍：通过预算+车位 gates 的多箱订单只有 {felt-crate+spring-crate}（整单 19.95 ≤ 20.00，单车位排队 78.2 ≤ 85 分钟）；每箱同级合装至多 3 件，最优解按“运出件数最多（6 件）→ 品级分值最高”把绒垫箱配给一级三件组、弹性支架箱配给三级三件组，二级整组本趟无箱位；其中 J06 另受弹簧箱冲击硬限制。提高预算至 ≥20.99 可启用泡棉箱承接二级组。"
+    },
+    {
+      "item_id": "J05",
+      "name": "青玉勒子",
+      "grade": "二级",
+      "shock_blocked_crates": [],
+      "safe_gated_crates": [
+        "felt-crate",
+        "foam-crate",
+        "spring-crate"
+      ],
+      "reason": "容量与优先级取舍：通过预算+车位 gates 的多箱订单只有 {felt-crate+spring-crate}（整单 19.95 ≤ 20.00，单车位排队 78.2 ≤ 85 分钟）；每箱同级合装至多 3 件，最优解按“运出件数最多（6 件）→ 品级分值最高”把绒垫箱配给一级三件组、弹性支架箱配给三级三件组，二级整组本趟无箱位；其中 J06 另受弹簧箱冲击硬限制。提高预算至 ≥20.99 可启用泡棉箱承接二级组。"
+    },
+    {
+      "item_id": "J06",
+      "name": "青玉簪",
+      "grade": "二级",
+      "shock_blocked_crates": [
+        "spring-crate"
+      ],
+      "safe_gated_crates": [
+        "felt-crate",
+        "foam-crate"
+      ],
+      "reason": "冲击硬约束：弹簧箱精确衰减 5.1408g > 容限 4.90g；唯一冲击可容的泡棉箱组合 {felt+foam} 整单租费 20.99 > 预算 20.00（且本单车位排程下未被选用）；所选 {felt+spring} 中绒垫箱按同级合装规则已载满一级组，不能跨级拼入二级件。"
+    }
+  ],
+  "plan_issued": true
+}

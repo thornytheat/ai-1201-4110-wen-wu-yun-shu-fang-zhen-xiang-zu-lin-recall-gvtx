@@ -1,0 +1,33 @@
+{
+  "manifest_id": "xunzhan-xiaoyu-20261201",
+  "title": "巡展小玉器闭库前装车配箱 intake",
+  "as_of": 1796100000,
+  "depot": "quayside",
+  "query": "transit box minimum:1.1m",
+  "rotation_allowed": true,
+  "rental_days": 7,
+  "budget_total": "20.00",
+  "currency": "CNY",
+  "loading_bays": 1,
+  "loading_close": 1796105100,
+  "close_note": "闭库/装车截止取租箱入口回执 packing_windows.pickup_until，即 catalog 中 blackout [1796105100,1796105400] 的起点（左闭右开有效窗口末端）",
+  "co_pack": {
+    "same_grade_only": true,
+    "max_pieces_per_crate": 3,
+    "gap_cm": 2.0,
+    "policy_note": "同级玉器方可同箱；每箱不超过 3 件，单件独立软包+隔板，单层摆放，以控制合装磕碰风险"
+  },
+  "grade_points": {"一级": 3, "二级": 2, "三级": 1},
+  "grade_risk": {"一级": 3, "二级": 2, "三级": 1},
+  "items": [
+    {"id": "J01", "name": "青玉琮", "grade": "一级", "dims_cm": [16, 16, 22], "packed_cm": [18, 18, 24], "shock_tolerance_g": "5.20", "weight_kg": 2.6, "note": "内圆外方，棱角需全包"},
+    {"id": "J02", "name": "青玉谷纹璧", "grade": "一级", "dims_cm": [20, 20, 3], "packed_cm": [24, 24, 8], "shock_tolerance_g": "5.14", "weight_kg": 1.8, "note": "薄璧，容限卡在 5.14g；弹簧箱精确衰减 5.1408g 超限"},
+    {"id": "J03", "name": "青玉璜", "grade": "一级", "dims_cm": [18, 10, 4], "packed_cm": [22, 14, 8], "shock_tolerance_g": "4.84", "weight_kg": 0.9, "note": "弧状薄件；泡棉箱精确衰减 4.8412g 超限，两位小数舍入后恰为 4.84 看似达标"},
+    {"id": "J04", "name": "白玉龙纹玦", "grade": "二级", "dims_cm": [12, 12, 3], "packed_cm": [16, 16, 8], "shock_tolerance_g": "5.60", "weight_kg": 0.7, "note": "有缺口环体"},
+    {"id": "J05", "name": "青玉勒子", "grade": "二级", "dims_cm": [4, 4, 11], "packed_cm": [8, 8, 15], "shock_tolerance_g": "5.1408", "weight_kg": 0.35, "note": "容限与弹簧箱精确衰减值相等，按‘超过才不放行’可放行"},
+    {"id": "J06", "name": "青玉簪", "grade": "二级", "dims_cm": [2, 2, 17], "packed_cm": [6, 6, 21], "shock_tolerance_g": "4.90", "weight_kg": 0.12, "note": "细长件；弹簧箱 5.1408g 超限，泡棉箱可容"},
+    {"id": "J07", "name": "青玉猪龙", "grade": "三级", "dims_cm": [10, 7, 9], "packed_cm": [14, 11, 13], "shock_tolerance_g": "6.50", "weight_kg": 1.1, "note": "圆雕厚实"},
+    {"id": "J08", "name": "青玉蝉", "grade": "三级", "dims_cm": [7, 4, 10], "packed_cm": [11, 8, 14], "shock_tolerance_g": "6.00", "weight_kg": 0.4, "note": "小件圆雕"},
+    {"id": "J09", "name": "青玉扳指", "grade": "三级", "dims_cm": [4, 4, 4], "packed_cm": [8, 8, 8], "shock_tolerance_g": "5.50", "weight_kg": 0.18, "note": "小件，可分层隔垫但本单按单层同箱处理"}
+  ]
+}

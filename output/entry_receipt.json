@@ -1,0 +1,173 @@
+{
+  "at": 1796100000,
+  "crate_processing_counts": {
+    "contextualized": 3,
+    "eligible": 3,
+    "indexed": 5,
+    "recalled": 5,
+    "selected": 3
+  },
+  "depot": "quayside",
+  "estimated_rental_days": 7,
+  "items": [
+    {
+      "available_quantity": 119.0,
+      "checks": [
+        "protected-interior-fit"
+      ],
+      "context": "fits-open-window",
+      "crate_context": {
+        "attenuated_shock_g": 4.48,
+        "rules_revision": 1,
+        "source_observations": [
+          {
+            "as_of": 1796099930,
+            "batch": "readings-1",
+            "release": 1
+          }
+        ],
+        "unit": "g"
+      },
+      "crate_designation": "Shock Crate · 绒垫展箱",
+      "crate_lease_live_until": 1796100600,
+      "estimated_fee": "8.52",
+      "order_score": -0.56022222,
+      "pickup_area": "quayside",
+      "position": 1,
+      "recall_channels": [
+        "text",
+        "facet"
+      ],
+      "row_version": 1,
+      "transit_crate": "felt-crate"
+    },
+    {
+      "available_quantity": 124.0,
+      "checks": [
+        "protected-interior-fit"
+      ],
+      "context": "fits-open-window",
+      "crate_context": {
+        "attenuated_shock_g": 4.841,
+        "rules_revision": 1,
+        "source_observations": [
+          {
+            "as_of": 1796099890,
+            "batch": "readings-1",
+            "release": 1
+          }
+        ],
+        "unit": "g"
+      },
+      "crate_designation": "Shock Crate · 泡棉骨架箱",
+      "crate_lease_live_until": 1796100600,
+      "estimated_fee": "12.47",
+      "order_score": -0.83674722,
+      "pickup_area": "quayside",
+      "position": 2,
+      "recall_channels": [
+        "text",
+        "facet"
+      ],
+      "row_version": 1,
+      "transit_crate": "foam-crate"
+    },
+    {
+      "available_quantity": 129.0,
+      "checks": [
+        "protected-interior-fit"
+      ],
+      "context": "fits-open-window",
+      "crate_context": {
+        "attenuated_shock_g": 5.141,
+        "rules_revision": 1,
+        "source_observations": [
+          {
+            "as_of": 1796099850,
+            "batch": "readings-2",
+            "release": 1
+          }
+        ],
+        "unit": "g"
+      },
+      "crate_designation": "Shock Crate · 弹性支架箱",
+      "crate_lease_live_until": 1796100600,
+      "estimated_fee": "11.43",
+      "order_score": -0.86126683,
+      "pickup_area": "quayside",
+      "position": 3,
+      "recall_channels": [
+        "text",
+        "facet"
+      ],
+      "row_version": 1,
+      "transit_crate": "spring-crate"
+    }
+  ],
+  "last_rule_release": 1,
+  "live_release": 1,
+  "matched_terms": [
+    "shock",
+    "crate"
+  ],
+  "notes": [
+    "depot-cost-and-cargo-sensitivity"
+  ],
+  "packing_windows": [
+    {
+      "crate": "felt-crate",
+      "pickup_until": 1796105100,
+      "rotation_requested": true,
+      "usable_interior_cm": [
+        119,
+        90,
+        69
+      ],
+      "warehouse_delay_minutes": 28.0
+    },
+    {
+      "crate": "foam-crate",
+      "pickup_until": 1796105100,
+      "rotation_requested": true,
+      "usable_interior_cm": [
+        124,
+        90,
+        69
+      ],
+      "warehouse_delay_minutes": 39.1
+    },
+    {
+      "crate": "spring-crate",
+      "pickup_until": 1796105100,
+      "rotation_requested": true,
+      "usable_interior_cm": [
+        129,
+        90,
+        69
+      ],
+      "warehouse_delay_minutes": 50.2
+    }
+  ],
+  "quote_expires_by": 1796100600,
+  "reasons": {
+    "lease-suspended": 1,
+    "out-of-area": 1
+  },
+  "receipt": "efd1193307bd39f1be63a810",
+  "release": 1,
+  "request_id": "jade-plan-entry-20261201",
+  "rewrites": [
+    {
+      "after": "shock crate",
+      "before": "transit box",
+      "rule": "published-alias",
+      "span": [
+        0,
+        11
+      ]
+    }
+  ],
+  "state": "crate-reservable",
+  "stock_reserved": false,
+  "unchanged_crate_keys": []
+}

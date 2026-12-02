@@ -1,0 +1,13 @@
+{
+  "at": 1796100000,
+  "limit": 6,
+  "request_id": "jade-plan-entry-20261201",
+  "options": {
+    "depot": "quayside",
+    "rotation_allowed": true,
+    "rental_days": 7,
+    "budget_limit": 100000,
+    "maximum_shock_g": 60
+  },
+  "query": "transit box minimum:1.1m"
+}
